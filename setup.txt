@@ -1,0 +1,47 @@
+SLEEP DETECTION MODEL SETUP
+
+1. Install
+- Use Python 3.11
+- Install Node.js LTS
+
+2. Backend
+```powershell
+cd backend
+py -3.11 -m venv venv
+venv\Scripts\activate
+python -m pip install --upgrade pip
+pip install -r requirement.txt
+python main.py
+```
+
+3. Frontend
+```powershell
+cd frontend
+npm install
+npm run dev
+```
+
+4. Open
+- `http://localhost:3000`
+
+5. Important
+- Keep both terminals open
+- Webcam permission must be enabled in Windows
+- Close Zoom/Teams/Camera app before running
+- `backend\shape_predictor_68_face_landmarks.dat` must stay in place
+
+6. If install fails
+```powershell
+cd backend
+Remove-Item -Recurse -Force venv
+py -3.11 -m venv venv
+venv\Scripts\activate
+python -m pip install --upgrade pip
+pip install -r requirement.txt
+```
+
+7. If port 8000 is busy
+```powershell
+netstat -ano | findstr :8000
+taskkill /PID <PID> /F
+```

@@ -1,0 +1,32 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Backend local data
+backend/venv/
+backend/__pycache__/
+backend/logs/*.csv
+backend/app_data.db
+backend/*.db-journal
+
+# Frontend local data
+frontend/node_modules/
+frontend/.next/
+frontend/.vercel/
+
+# Root local data
+logs/*.csv
+
+# Keep empty log folders in git
+!logs/.gitkeep
+!backend/logs/.gitkeep
+
+# Nested repo metadata should not be part of the parent repo
+frontend/.git/
